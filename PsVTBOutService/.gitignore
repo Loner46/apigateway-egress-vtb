@@ -1,0 +1,30 @@
+## .NET build artifacts
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## Logs
+logs/
+*.log
+
+## Rider / VS
+.idea/
+.vs/
+*.user
+*.suo
+
+## OS
+.DS_Store
+Thumbs.db
+
+# GitLab files
+.gitlab-ci.yml
+/Certs
+appsettings.json
+appsettings.Development.json
