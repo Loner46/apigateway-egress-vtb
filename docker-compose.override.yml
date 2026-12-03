@@ -1,0 +1,10 @@
+services:
+  vtb-egress-service:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_HTTP_PORTS=8080
+    ports:
+      - "5108:8080"
+    volumes:
+      - /home/services/apps/Logs/vtb-egress-service/:/app/logs
+      - ./Certs:/app/Certs:ro

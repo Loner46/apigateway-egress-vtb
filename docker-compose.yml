@@ -1,0 +1,8 @@
+services:
+  vtb-egress-service:
+    image: ${DOCKER_REGISTRY-}vtb-egress-service
+    container_name: vtb-egress-service
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: PsVTBOutService/Dockerfile

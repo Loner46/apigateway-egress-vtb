@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Vasl.OutService.Core</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Vasl Development Team</Authors>
+    <Description>Reusable core for Vasl outgoing payment integration services: Vasl API contract (checkaccount/pay/checkpaymentstatus/getbalance), MD5 signature auth and a provider abstraction that any concrete out-service implements.</Description>
+    <PackageId>Vasl.OutService.Core</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+</Project>
